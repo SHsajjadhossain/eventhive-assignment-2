@@ -6,7 +6,7 @@ async function startServer() {
   try {
     await pool.query("SELECT 1");
 
-    app.listen(env.PORT, () => {
+    app.listen(env.PORT, "0.0.0.0", () => {
       console.log(`EventHive API is running on port ${env.PORT}`);
     });
   } catch (error) {
