@@ -8,6 +8,7 @@ I made this project for Assignment 2 using Node.js, TypeScript, Express and Post
 
 - **GitHub repository:** https://github.com/SHsajjadhossain/eventhive-assignment-2
 - **Live API:** https://eventhive-assignment-2.onrender.com
+- **Interview video:** `https://drive.google.com/drive/folders/1WyOJ8otDngLww96Yxeb8V0rF07ggMsyv?usp=sharing`
 
 ## Technologies used
 
@@ -681,3 +682,4 @@ I used NeonDB for PostgreSQL and Render for hosting the API.
 
 - **GitHub repository:** https://github.com/SHsajjadhossain/eventhive-assignment-2
 - **Live API URL:** https://eventhive-assignment-2.onrender.com
+- **Interview video:** `https://drive.google.com/drive/folders/1WyOJ8otDngLww96Yxeb8V0rF07ggMsyv?usp=sharing`
